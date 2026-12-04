@@ -56,7 +56,7 @@ void setup(){
   
   //Part 2 collecting all the information from the csv and assigning it to variables
   
-  String currentDat = ""; 
+  String currentDay = ""; 
   // Tracks the current date
   
   int countL = 0;         
